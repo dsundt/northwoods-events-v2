@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T18:11:50.019613+00:00",
+  "generated_at": "2026-12-03T04:09:58.342154+00:00",
   "sources_processed": 8,
-  "total_events": 431,
+  "total_events": 424,
   "source_logs": [
     {
       "id": "boulder-junction-tec",
@@ -9,7 +9,7 @@
       "type": "tec_rest",
       "url": "https://boulderjct.org/",
       "ok": true,
-      "count": 33,
+      "count": 32,
       "error": null,
       "slug": "boulder-junction-tec",
       "ics_path": "by-source/boulder-junction-tec.ics",
@@ -22,7 +22,7 @@
       "type": "tec_rest",
       "url": "https://eagleriver.org/",
       "ok": true,
-      "count": 329,
+      "count": 326,
       "error": null,
       "slug": "eagle-river-chamber-tec",
       "ics_path": "by-source/eagle-river-chamber-tec.ics",
@@ -34,11 +34,11 @@
       "name": "St. Germain Chamber (GrowthZone)",
       "type": "growthzone_html",
       "url": "https://stgermainwi.chambermaster.com/events/calendar?o=alpha",
-      "ok": true,
-      "count": 3,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://stgermainwi.chambermaster.com/events/calendar?o=alpha",
       "slug": "st-germain-chamber-growthzone",
-      "ics_path": "by-source/st-germain-chamber-growthzone.ics",
+      "ics_path": null,
       "warnings": [],
       "notes": []
     },
@@ -112,17 +112,6 @@
     {
       "calendar": "Boulder Junction (TEC)",
       "source": "Boulder Junction (TEC)",
-      "title": "NLDC @ the Library! Knowledge at Noon Program",
-      "start_utc": "2026-12-02 12:00:00",
-      "end_utc": "2026-12-02 13:00:00",
-      "location": "Boulder Junction Public Library, 5392 Park Street, Boulder Junction, WI",
-      "url": "https://boulderjct.org/events/nldc-the-library-knowledge-at-noon-program/",
-      "uid": "53959",
-      "_source": null
-    },
-    {
-      "calendar": "Boulder Junction (TEC)",
-      "source": "Boulder Junction (TEC)",
       "title": "Camp Jorn Registration Kick-off at Howling Dog",
       "start_utc": "2026-12-03 17:00:00",
       "end_utc": "2026-12-03 20:00:00",
@@ -470,61 +459,6 @@
       "location": "Land O&#8217;Lakes Arts (LOLA), 4262 Cty Hwy B, Land O Lakes, WI",
       "url": "https://boulderjct.org/events/lola-open-mic-nights/2027-03-26/",
       "uid": "53574",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Holiday Photo Booth",
-      "start_utc": "2026-12-02 08:00:00",
-      "end_utc": "2026-12-02 17:00:00",
-      "location": "Walter E. Olson Memorial Library, 203 North Main Street, Eagle River, Wisconsin",
-      "url": "https://eagleriver.org/events/holiday-photo-booth/2026-12-02/",
-      "uid": "10021901",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Heart and Soul Quilters Group",
-      "start_utc": "2026-12-02 09:00:00",
-      "end_utc": "2026-12-02 12:00:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/heart-and-soul-quilters-group/2026-12-02/",
-      "uid": "10015275",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Bingocize at The Rock Mission Center",
-      "start_utc": "2026-12-02 12:00:00",
-      "end_utc": "2026-12-02 13:30:00",
-      "location": "The Rock Mission Center, 1019 East Wall Street, Eagle River, Wisconsin",
-      "url": "https://eagleriver.org/events/bingocize-at-the-rock-mission-center/2026-12-02/",
-      "uid": "10021789",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Northwoods Carvers/Scrabble/Cribbage",
-      "start_utc": "2026-12-02 12:30:00",
-      "end_utc": "2026-12-02 16:30:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/northwoods-carvers-scrabble-cribbage/2026-12-02/",
-      "uid": "10015014",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Teen Soap &#038; Sip and Trinket Trade at Roots Juice",
-      "start_utc": "2026-12-02 15:30:00",
-      "end_utc": "2026-12-02 18:00:00",
-      "location": "Roots Juice, 114 E Wall St, Eagle River",
-      "url": "https://eagleriver.org/events/teen-soap-sip-and-trinket-trade-at-roots-juice/",
-      "uid": "29672",
       "_source": null
     },
     {
@@ -4092,37 +4026,26 @@
       "_source": null
     },
     {
-      "calendar": "St. Germain Chamber (GrowthZone)",
-      "source": "St. Germain Chamber (GrowthZone)",
-      "title": "Jingle Bell 5K Run Canceled",
-      "start_utc": "2025-12-06T00:00:00",
-      "end_utc": null,
-      "location": "December 6th, 2025",
-      "url": "https://st-germain.com/events/jingle-bell-5k-run-canceled/",
-      "uid": null,
-      "_source": "growthzone_html"
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Happy Hour at The Brew Station",
+      "start_utc": "2027-04-02 16:00:00",
+      "end_utc": "2027-04-02 18:00:00",
+      "location": "The Brew Station",
+      "url": "https://eagleriver.org/events/happy-hour-at-the-brew-station/2027-04-02/",
+      "uid": "10013950",
+      "_source": null
     },
     {
-      "calendar": "St. Germain Chamber (GrowthZone)",
-      "source": "St. Germain Chamber (GrowthZone)",
-      "title": "Jingle Bell Run 2025",
-      "start_utc": "2025-12-04T10:00:00",
-      "end_utc": null,
-      "location": "December 4th, 2025",
-      "url": "https://st-germain.com/events/jingle-bell-run-2025/",
-      "uid": null,
-      "_source": "growthzone_html"
-    },
-    {
-      "calendar": "St. Germain Chamber (GrowthZone)",
-      "source": "St. Germain Chamber (GrowthZone)",
-      "title": "Lighting Up St. Germain 2025",
-      "start_utc": "2025-11-29T16:30:00",
-      "end_utc": null,
-      "location": "November 29th, 2025",
-      "url": "https://st-germain.com/events/lighting-up-st-germain-2025/",
-      "uid": null,
-      "_source": "growthzone_html"
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Live Music Weekends at Sweetwater Spirits and Resort",
+      "start_utc": "2027-04-02 21:00:00",
+      "end_utc": "2027-04-02 23:00:00",
+      "location": "Sweetwater Sprits and Resort, 2010 US Hwy 45, Eagle River",
+      "url": "https://eagleriver.org/events/live-music-weekends-at-sweetwater-spirits-and-resort/2027-04-02/",
+      "uid": "10018261",
+      "_source": null
     },
     {
       "calendar": "St. Germain Chamber (WP)",
@@ -4836,7 +4759,7 @@
       "end_utc": null,
       "location": "Pine Lawn Cemetery to Remember and Honor our veterans through the laying of",
       "url": "https://manitowishwaters.org/event/wreaths-across-america/1034/",
-      "uid": "sv-4781763739720713492",
+      "uid": "sv-4698694874390934835",
       "_source": null
     },
     {
@@ -4855,17 +4778,6 @@
     {
       "calendar": "Boulder Junction (TEC)",
       "source": "Boulder Junction (TEC)",
-      "title": "NLDC @ the Library! Knowledge at Noon Program",
-      "start_utc": "2026-12-02 12:00:00",
-      "end_utc": "2026-12-02 13:00:00",
-      "location": "Boulder Junction Public Library, 5392 Park Street, Boulder Junction, WI",
-      "url": "https://boulderjct.org/events/nldc-the-library-knowledge-at-noon-program/",
-      "uid": "53959",
-      "_source": null
-    },
-    {
-      "calendar": "Boulder Junction (TEC)",
-      "source": "Boulder Junction (TEC)",
       "title": "Camp Jorn Registration Kick-off at Howling Dog",
       "start_utc": "2026-12-03 17:00:00",
       "end_utc": "2026-12-03 20:00:00",
@@ -5213,61 +5125,6 @@
       "location": "Land O&#8217;Lakes Arts (LOLA), 4262 Cty Hwy B, Land O Lakes, WI",
       "url": "https://boulderjct.org/events/lola-open-mic-nights/2027-03-26/",
       "uid": "53574",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Holiday Photo Booth",
-      "start_utc": "2026-12-02 08:00:00",
-      "end_utc": "2026-12-02 17:00:00",
-      "location": "Walter E. Olson Memorial Library, 203 North Main Street, Eagle River, Wisconsin",
-      "url": "https://eagleriver.org/events/holiday-photo-booth/2026-12-02/",
-      "uid": "10021901",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Heart and Soul Quilters Group",
-      "start_utc": "2026-12-02 09:00:00",
-      "end_utc": "2026-12-02 12:00:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/heart-and-soul-quilters-group/2026-12-02/",
-      "uid": "10015275",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Bingocize at The Rock Mission Center",
-      "start_utc": "2026-12-02 12:00:00",
-      "end_utc": "2026-12-02 13:30:00",
-      "location": "The Rock Mission Center, 1019 East Wall Street, Eagle River, Wisconsin",
-      "url": "https://eagleriver.org/events/bingocize-at-the-rock-mission-center/2026-12-02/",
-      "uid": "10021789",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Northwoods Carvers/Scrabble/Cribbage",
-      "start_utc": "2026-12-02 12:30:00",
-      "end_utc": "2026-12-02 16:30:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/northwoods-carvers-scrabble-cribbage/2026-12-02/",
-      "uid": "10015014",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Teen Soap &#038; Sip and Trinket Trade at Roots Juice",
-      "start_utc": "2026-12-02 15:30:00",
-      "end_utc": "2026-12-02 18:00:00",
-      "location": "Roots Juice, 114 E Wall St, Eagle River",
-      "url": "https://eagleriver.org/events/teen-soap-sip-and-trinket-trade-at-roots-juice/",
-      "uid": "29672",
       "_source": null
     },
     {
@@ -8835,37 +8692,26 @@
       "_source": null
     },
     {
-      "calendar": "St. Germain Chamber (GrowthZone)",
-      "source": "St. Germain Chamber (GrowthZone)",
-      "title": "Jingle Bell 5K Run Canceled",
-      "start_utc": "2025-12-06T00:00:00",
-      "end_utc": null,
-      "location": "December 6th, 2025",
-      "url": "https://st-germain.com/events/jingle-bell-5k-run-canceled/",
-      "uid": null,
-      "_source": "growthzone_html"
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Happy Hour at The Brew Station",
+      "start_utc": "2027-04-02 16:00:00",
+      "end_utc": "2027-04-02 18:00:00",
+      "location": "The Brew Station",
+      "url": "https://eagleriver.org/events/happy-hour-at-the-brew-station/2027-04-02/",
+      "uid": "10013950",
+      "_source": null
     },
     {
-      "calendar": "St. Germain Chamber (GrowthZone)",
-      "source": "St. Germain Chamber (GrowthZone)",
-      "title": "Jingle Bell Run 2025",
-      "start_utc": "2025-12-04T10:00:00",
-      "end_utc": null,
-      "location": "December 4th, 2025",
-      "url": "https://st-germain.com/events/jingle-bell-run-2025/",
-      "uid": null,
-      "_source": "growthzone_html"
-    },
-    {
-      "calendar": "St. Germain Chamber (GrowthZone)",
-      "source": "St. Germain Chamber (GrowthZone)",
-      "title": "Lighting Up St. Germain 2025",
-      "start_utc": "2025-11-29T16:30:00",
-      "end_utc": null,
-      "location": "November 29th, 2025",
-      "url": "https://st-germain.com/events/lighting-up-st-germain-2025/",
-      "uid": null,
-      "_source": "growthzone_html"
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Live Music Weekends at Sweetwater Spirits and Resort",
+      "start_utc": "2027-04-02 21:00:00",
+      "end_utc": "2027-04-02 23:00:00",
+      "location": "Sweetwater Sprits and Resort, 2010 US Hwy 45, Eagle River",
+      "url": "https://eagleriver.org/events/live-music-weekends-at-sweetwater-spirits-and-resort/2027-04-02/",
+      "uid": "10018261",
+      "_source": null
     },
     {
       "calendar": "St. Germain Chamber (WP)",
@@ -9579,7 +9425,7 @@
       "end_utc": null,
       "location": "Pine Lawn Cemetery to Remember and Honor our veterans through the laying of",
       "url": "https://manitowishwaters.org/event/wreaths-across-america/1034/",
-      "uid": "sv-4781763739720713492",
+      "uid": "sv-4698694874390934835",
       "_source": null
     },
     {
@@ -9594,9 +9440,9 @@
       "_source": null
     }
   ],
-  "events_preview_count": 431,
+  "events_preview_count": 424,
   "curated_feeds": {
-    "generated_at": "2026-12-02T18:11:50.044948+00:00",
+    "generated_at": "2026-12-03T04:09:58.370605+00:00",
     "total_feeds": 3,
     "enabled_feeds": 3,
     "feeds": [
