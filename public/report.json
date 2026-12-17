@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:08:13.629772+00:00",
+  "generated_at": "2026-12-17T04:07:40.115881+00:00",
   "sources_processed": 8,
   "total_events": 447,
   "source_logs": [
@@ -104,7 +104,11 @@
       "error": null,
       "slug": "sayner-star-lake-cloverland-tec",
       "ics_path": "by-source/sayner-star-lake-cloverland-tec.ics",
-      "warnings": [],
+      "warnings": [
+        "Used TEC ICS fallback: https://sayner-starlake-cloverland.org/events/?ical=1&tribe_display=list&tribe-bar-date=2026-12-16",
+        "ics fallback failed for Sayner Star Lake Cloverland (TEC): Found no components where exactly one is required: b'' (https://sayner-starlake-cloverland.org/events/?ical=1)",
+        "ics fallback failed for Sayner Star Lake Cloverland (TEC): Found no components where exactly one is required: b'' (https://sayner-starlake-cloverland.org/events/?ical=1&tribe_display=list)"
+      ],
       "notes": []
     }
   ],
@@ -112,17 +116,6 @@
     {
       "calendar": "Boulder Junction (TEC)",
       "source": "Boulder Junction (TEC)",
-      "title": "Singo Bingo at Aqualand Ale House",
-      "start_utc": "2026-12-16 18:00:00",
-      "end_utc": "2026-12-16 19:00:00",
-      "location": "Aqualand Ale House, 10450 Main Street, Boulder Junction, WI",
-      "url": "https://boulderjct.org/events/singo-bingo-at-aqualand-ale-house-4/",
-      "uid": "54022",
-      "_source": null
-    },
-    {
-      "calendar": "Boulder Junction (TEC)",
-      "source": "Boulder Junction (TEC)",
       "title": "Paint, Pair, and Wear: A Wooden Earring Workshop at North Lakeland Discovery Center",
       "start_utc": "2026-12-18 16:30:00",
       "end_utc": "2026-12-18 18:00:00",
@@ -770,25 +763,14 @@
       "_source": null
     },
     {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Heart and Soul Quilters Group",
-      "start_utc": "2026-12-16 09:00:00",
-      "end_utc": "2026-12-16 12:00:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/heart-and-soul-quilters-group/2026-12-16/",
-      "uid": "10015277",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Northwoods Carvers/Scrabble/Cribbage",
-      "start_utc": "2026-12-16 12:30:00",
-      "end_utc": "2026-12-16 16:30:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/northwoods-carvers-scrabble-cribbage/2026-12-16/",
-      "uid": "10015016",
+      "calendar": "Boulder Junction (TEC)",
+      "source": "Boulder Junction (TEC)",
+      "title": "Team Trivia by Todd at Boulder Jct Brewing Co",
+      "start_utc": "2027-04-16 18:00:00",
+      "end_utc": "2027-04-16 20:00:00",
+      "location": "Boulder Jct Brewing Co., 10351 Main Street, Boulder Junction",
+      "url": "https://boulderjct.org/events/team-trivia-by-todd-at-boulder-jct-brewing-co-4/2027-04-16/",
+      "uid": "54054",
       "_source": null
     },
     {
@@ -1432,17 +1414,6 @@
     {
       "calendar": "Eagle River Chamber (TEC)",
       "source": "Eagle River Chamber (TEC)",
-      "title": "Lord of the Rings Trivia Night at Tribute Brewing Co.",
-      "start_utc": "2027-01-04 18:00:00",
-      "end_utc": "2027-01-04 20:00:00",
-      "location": "Tribute Brewing Company, 1106 North Bluebird Road, Eagle River, Wisconsin",
-      "url": "https://eagleriver.org/events/lord-of-the-rings-trivia-night-at-tribute-brewing-co/",
-      "uid": "29971",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
       "title": "Story Time at the Walter E. Olson Memorial Library",
       "start_utc": "2027-01-05 10:00:00",
       "end_utc": "2027-01-05 11:00:00",
@@ -1669,6 +1640,17 @@
       "location": "The Warehouse Art Center, 107 South Railroad Street, Eagle River, Wisconsin",
       "url": "https://eagleriver.org/events/hatha-yoga-monday-nights-at-the-warehouse-community-art-center/2027-01-11/",
       "uid": "10016505",
+      "_source": null
+    },
+    {
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Lord of the Rings Trivia Night at Tribute Brewing Co.",
+      "start_utc": "2027-01-11 18:00:00",
+      "end_utc": "2027-01-11 20:00:00",
+      "location": "Tribute Brewing Company, 1106 North Bluebird Road, Eagle River, Wisconsin",
+      "url": "https://eagleriver.org/events/lord-of-the-rings-trivia-night-at-tribute-brewing-co/",
+      "uid": "29971",
       "_source": null
     },
     {
@@ -4257,6 +4239,28 @@
       "_source": null
     },
     {
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Happy Hour at The Brew Station",
+      "start_utc": "2027-04-16 16:00:00",
+      "end_utc": "2027-04-16 18:00:00",
+      "location": "The Brew Station",
+      "url": "https://eagleriver.org/events/happy-hour-at-the-brew-station/2027-04-16/",
+      "uid": "10013952",
+      "_source": null
+    },
+    {
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Live Music Weekends at Sweetwater Spirits and Resort",
+      "start_utc": "2027-04-16 21:00:00",
+      "end_utc": "2027-04-16 23:00:00",
+      "location": "Sweetwater Sprits and Resort, 2010 US Hwy 45, Eagle River",
+      "url": "https://eagleriver.org/events/live-music-weekends-at-sweetwater-spirits-and-resort/2027-04-16/",
+      "uid": "10018263",
+      "_source": null
+    },
+    {
       "calendar": "St. Germain Chamber (WP)",
       "source": "St. Germain Chamber (WP)",
       "title": "Bo-Boen Chili Fest 2026",
@@ -5012,18 +5016,18 @@
       "end_utc": null,
       "location": "Pine Lawn Cemetery to Remember and Honor our veterans through the laying of",
       "url": "https://manitowishwaters.org/event/wreaths-across-america/1034/",
-      "uid": "sv-8658548762765419224",
+      "uid": "sv-7672820988501110984",
       "_source": null
     },
     {
       "calendar": "Sayner Star Lake Cloverland (TEC)",
       "source": "Sayner Star Lake Cloverland (TEC)",
-      "title": "Northwoods Jazz Group Christmas Concert &#038; “Chair-ity” Dinner Fundraiser",
-      "start_utc": "2026-12-16 17:30:00",
-      "end_utc": "2026-12-16 20:00:00",
-      "location": "Plum Lake Community Center, 3010 Schnettler Parkway, Sayner, WI",
+      "title": "Northwoods Jazz Group Christmas Concert & “Chair-ity” Dinner Fundraiser",
+      "start_utc": "2026-12-16T23:30:00+00:00",
+      "end_utc": "2026-12-17T02:00:00+00:00",
+      "location": "Plum Lake Community Center, 3010 Schnettler Parkway, Sayner, WI, 54560, United States",
       "url": "https://sayner-starlake-cloverland.org/event/northwoods-jazz-group-christmas-concert-chair-ity-dinner-fundraiser/",
-      "uid": "1690",
+      "uid": "09ed064f7e7a9e880a92d2e435661d3bab6890f0@northwoods-v2",
       "_source": null
     }
   ],
@@ -5031,17 +5035,6 @@
     {
       "calendar": "Boulder Junction (TEC)",
       "source": "Boulder Junction (TEC)",
-      "title": "Singo Bingo at Aqualand Ale House",
-      "start_utc": "2026-12-16 18:00:00",
-      "end_utc": "2026-12-16 19:00:00",
-      "location": "Aqualand Ale House, 10450 Main Street, Boulder Junction, WI",
-      "url": "https://boulderjct.org/events/singo-bingo-at-aqualand-ale-house-4/",
-      "uid": "54022",
-      "_source": null
-    },
-    {
-      "calendar": "Boulder Junction (TEC)",
-      "source": "Boulder Junction (TEC)",
       "title": "Paint, Pair, and Wear: A Wooden Earring Workshop at North Lakeland Discovery Center",
       "start_utc": "2026-12-18 16:30:00",
       "end_utc": "2026-12-18 18:00:00",
@@ -5689,25 +5682,14 @@
       "_source": null
     },
     {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Heart and Soul Quilters Group",
-      "start_utc": "2026-12-16 09:00:00",
-      "end_utc": "2026-12-16 12:00:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/heart-and-soul-quilters-group/2026-12-16/",
-      "uid": "10015277",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
-      "title": "Northwoods Carvers/Scrabble/Cribbage",
-      "start_utc": "2026-12-16 12:30:00",
-      "end_utc": "2026-12-16 16:30:00",
-      "location": "Kalmar Community Center",
-      "url": "https://eagleriver.org/events/northwoods-carvers-scrabble-cribbage/2026-12-16/",
-      "uid": "10015016",
+      "calendar": "Boulder Junction (TEC)",
+      "source": "Boulder Junction (TEC)",
+      "title": "Team Trivia by Todd at Boulder Jct Brewing Co",
+      "start_utc": "2027-04-16 18:00:00",
+      "end_utc": "2027-04-16 20:00:00",
+      "location": "Boulder Jct Brewing Co., 10351 Main Street, Boulder Junction",
+      "url": "https://boulderjct.org/events/team-trivia-by-todd-at-boulder-jct-brewing-co-4/2027-04-16/",
+      "uid": "54054",
       "_source": null
     },
     {
@@ -6351,17 +6333,6 @@
     {
       "calendar": "Eagle River Chamber (TEC)",
       "source": "Eagle River Chamber (TEC)",
-      "title": "Lord of the Rings Trivia Night at Tribute Brewing Co.",
-      "start_utc": "2027-01-04 18:00:00",
-      "end_utc": "2027-01-04 20:00:00",
-      "location": "Tribute Brewing Company, 1106 North Bluebird Road, Eagle River, Wisconsin",
-      "url": "https://eagleriver.org/events/lord-of-the-rings-trivia-night-at-tribute-brewing-co/",
-      "uid": "29971",
-      "_source": null
-    },
-    {
-      "calendar": "Eagle River Chamber (TEC)",
-      "source": "Eagle River Chamber (TEC)",
       "title": "Story Time at the Walter E. Olson Memorial Library",
       "start_utc": "2027-01-05 10:00:00",
       "end_utc": "2027-01-05 11:00:00",
@@ -6588,6 +6559,17 @@
       "location": "The Warehouse Art Center, 107 South Railroad Street, Eagle River, Wisconsin",
       "url": "https://eagleriver.org/events/hatha-yoga-monday-nights-at-the-warehouse-community-art-center/2027-01-11/",
       "uid": "10016505",
+      "_source": null
+    },
+    {
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Lord of the Rings Trivia Night at Tribute Brewing Co.",
+      "start_utc": "2027-01-11 18:00:00",
+      "end_utc": "2027-01-11 20:00:00",
+      "location": "Tribute Brewing Company, 1106 North Bluebird Road, Eagle River, Wisconsin",
+      "url": "https://eagleriver.org/events/lord-of-the-rings-trivia-night-at-tribute-brewing-co/",
+      "uid": "29971",
       "_source": null
     },
     {
@@ -9176,6 +9158,28 @@
       "_source": null
     },
     {
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Happy Hour at The Brew Station",
+      "start_utc": "2027-04-16 16:00:00",
+      "end_utc": "2027-04-16 18:00:00",
+      "location": "The Brew Station",
+      "url": "https://eagleriver.org/events/happy-hour-at-the-brew-station/2027-04-16/",
+      "uid": "10013952",
+      "_source": null
+    },
+    {
+      "calendar": "Eagle River Chamber (TEC)",
+      "source": "Eagle River Chamber (TEC)",
+      "title": "Live Music Weekends at Sweetwater Spirits and Resort",
+      "start_utc": "2027-04-16 21:00:00",
+      "end_utc": "2027-04-16 23:00:00",
+      "location": "Sweetwater Sprits and Resort, 2010 US Hwy 45, Eagle River",
+      "url": "https://eagleriver.org/events/live-music-weekends-at-sweetwater-spirits-and-resort/2027-04-16/",
+      "uid": "10018263",
+      "_source": null
+    },
+    {
       "calendar": "St. Germain Chamber (WP)",
       "source": "St. Germain Chamber (WP)",
       "title": "Bo-Boen Chili Fest 2026",
@@ -9931,24 +9935,24 @@
       "end_utc": null,
       "location": "Pine Lawn Cemetery to Remember and Honor our veterans through the laying of",
       "url": "https://manitowishwaters.org/event/wreaths-across-america/1034/",
-      "uid": "sv-8658548762765419224",
+      "uid": "sv-7672820988501110984",
       "_source": null
     },
     {
       "calendar": "Sayner Star Lake Cloverland (TEC)",
       "source": "Sayner Star Lake Cloverland (TEC)",
-      "title": "Northwoods Jazz Group Christmas Concert &#038; “Chair-ity” Dinner Fundraiser",
-      "start_utc": "2026-12-16 17:30:00",
-      "end_utc": "2026-12-16 20:00:00",
-      "location": "Plum Lake Community Center, 3010 Schnettler Parkway, Sayner, WI",
+      "title": "Northwoods Jazz Group Christmas Concert & “Chair-ity” Dinner Fundraiser",
+      "start_utc": "2026-12-16T23:30:00+00:00",
+      "end_utc": "2026-12-17T02:00:00+00:00",
+      "location": "Plum Lake Community Center, 3010 Schnettler Parkway, Sayner, WI, 54560, United States",
       "url": "https://sayner-starlake-cloverland.org/event/northwoods-jazz-group-christmas-concert-chair-ity-dinner-fundraiser/",
-      "uid": "1690",
+      "uid": "09ed064f7e7a9e880a92d2e435661d3bab6890f0@northwoods-v2",
       "_source": null
     }
   ],
   "events_preview_count": 447,
   "curated_feeds": {
-    "generated_at": "2026-12-16T18:08:13.658140+00:00",
+    "generated_at": "2026-12-17T04:07:40.139271+00:00",
     "total_feeds": 3,
     "enabled_feeds": 3,
     "feeds": [
